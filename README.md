@@ -1,5 +1,7 @@
 # honest-pl-holidays-mcp
 
+<!-- mcp-name: io.github.bartosz-kuc/honest-pl-holidays-mcp -->
+
 Local MCP server for **Polish public holidays and business-day arithmetic**. Wraps the open [Nager.Date](https://date.nager.at/) holiday database and adds bookkeeping-friendly business-day math on top.
 
 Part of the [honest-mcp family](https://github.com/bartosz-kuc?tab=repositories) of small, auditable, local-first MCP servers.
@@ -69,6 +71,29 @@ Claude Desktop `claude_desktop_config.json`:
   }
 }
 ```
+
+### Alternative: install from PyPI (`uvx`)
+
+The server is also published on PyPI as `honest-pl-holidays-mcp`, so you can skip the clone and the venv. With [uv](https://docs.astral.sh/uv/) installed:
+
+```bash
+claude mcp add pl-holidays -- uvx honest-pl-holidays-mcp
+```
+
+Claude Desktop `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "pl-holidays": {
+      "command": "uvx",
+      "args": ["honest-pl-holidays-mcp"]
+    }
+  }
+}
+```
+
+`pip install honest-pl-holidays-mcp` works too; it installs the `honest-pl-holidays-mcp` command.
 
 ## Example usage
 

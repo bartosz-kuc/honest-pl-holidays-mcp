@@ -1,10 +1,23 @@
 {
-  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
-  "name": "pl-holidays-mcp",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bartosz-kuc/honest-pl-holidays-mcp",
+  "title": "Polish Public Holidays",
   "description": "Local MCP server for Polish public holidays and business-day math.",
   "repository": {
     "url": "https://github.com/bartosz-kuc/honest-pl-holidays-mcp",
     "source": "github"
   },
-  "version": "0.1.0"
+  "websiteUrl": "https://github.com/bartosz-kuc/honest-pl-holidays-mcp",
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "honest-pl-holidays-mcp",
+      "version": "0.2.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
 }
