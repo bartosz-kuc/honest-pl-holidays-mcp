@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """pl-holidays-mcp — MCP server for Polish public holidays and business-day math.
 
 Wraps https://date.nager.at/api/v3/ — Nager.Date's open holiday database
